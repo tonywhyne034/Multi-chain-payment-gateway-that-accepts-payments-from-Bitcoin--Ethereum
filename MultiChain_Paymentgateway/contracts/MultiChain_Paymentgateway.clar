@@ -208,7 +208,6 @@
     (ok true)
   )
 )
-
 ;; Core payment functions
 (define-public (create-payment-request 
   (amount uint) 
