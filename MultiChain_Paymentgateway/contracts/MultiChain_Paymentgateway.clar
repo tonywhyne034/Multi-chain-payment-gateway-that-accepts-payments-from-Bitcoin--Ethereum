@@ -71,7 +71,6 @@
     oracle: principal
   }
 )
-
 ;; Merchant Balances
 (define-map merchant-balances
   { merchant: principal }
