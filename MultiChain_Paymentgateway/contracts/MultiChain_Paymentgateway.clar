@@ -61,7 +61,6 @@
     amount-confirmed: uint
   }
 )
-
 ;; Network Exchange Rates (STX per unit)
 (define-map exchange-rates
   { network-id: uint }
