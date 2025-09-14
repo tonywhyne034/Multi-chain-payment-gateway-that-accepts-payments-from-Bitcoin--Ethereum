@@ -359,7 +359,6 @@
     (ok amount)
   )
 )
-
 ;; Query functions for payment status
 (define-read-only (get-payment-confirmations (payment-id uint) (oracle principal))
   (map-get? payment-confirmations { payment-id: payment-id, oracle: oracle })
