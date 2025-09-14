@@ -51,7 +51,6 @@
     settled-amount: uint
   }
 )
-
 ;; Payment Confirmations (from oracles)
 (define-map payment-confirmations
   { payment-id: uint, oracle: principal }
