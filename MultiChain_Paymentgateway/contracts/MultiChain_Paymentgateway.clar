@@ -28,7 +28,6 @@
     min-confirmations: uint
   }
 )
-
 ;; Oracle Management
 (define-map authorized-oracles
   { oracle: principal }
