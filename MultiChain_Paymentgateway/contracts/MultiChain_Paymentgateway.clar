@@ -34,7 +34,6 @@
   { oracle: principal }
   { authorized: bool, network-id: uint }
 )
-
 ;; Payment Requests
 (define-map payment-requests
   { payment-id: uint }
