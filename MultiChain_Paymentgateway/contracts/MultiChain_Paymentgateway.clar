@@ -77,7 +77,6 @@
   { merchant: principal }
   { balance: uint }
 )
-
 ;; Initialize supported networks
 (map-set supported-networks 
   { network-id: u1 } 
